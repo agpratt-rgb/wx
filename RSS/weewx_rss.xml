@@ -1,0 +1,136 @@
+<?xml version="1.0"?>
+<rss version="2.0" 
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#" >
+   <channel>
+      <title>PrattShack, Red Wing, MN, Weather Conditions</title>
+      <link></link>
+      <description>Current conditions, and daily, monthly, and yearly summaries</description>
+      <language>"en"</language>
+      <pubDate>Sat, 02 Jan 2027 05:27:00 CST</pubDate>
+
+      <lastBuildDate>Sat, 02 Jan 2027 05:27:00 CST</lastBuildDate>
+      <docs>http://blogs.law.harvard.edu/tech/rss</docs>
+      <generator>weewx 5.6.0</generator>
+      <ttl>1.0 minute</ttl>
+      
+      <item>
+         <title>Weather Conditions at 2027-01-02 05:27</title>
+         <link></link>
+         <description>
+           Outside Temperature: 32.2&#176;F; 
+           Barometer: 30.330 inHg; 
+           Wind: 0 mph from    N/A; 
+           Rain Rate: 0.00 in/h; 
+           Inside Temperature: 69.8&#176;F
+         </description>
+         <pubDate>Sat, 02 Jan 2027 05:27:00 CST</pubDate>
+	     <geo:lat>44.56476</geo:lat>
+    	 <geo:long>-92.59669</geo:long>
+ 		 <content:encoded><![CDATA[
+           <p>
+             Time: 2027-01-02 05:27<br/>
+             Outside Temperature: 32.2&#176;F<br/>
+             Inside Temperature:  69.8&#176;F<br/>
+             Wind Chill: 32.2&#176;F<br/>
+             Heat Index: 32.2&#176;F<br/>
+             Dew Point: 27.9&#176;F<br/>
+             Humidity: 84%<br/>
+             Barometer: 30.330 inHg<br/>
+             Wind: 0 mph from    N/A<br/>
+             Rain Rate: 0.00 in/h<br/>
+        </p>
+      ]]></content:encoded>
+      </item>
+
+      <item>
+         <title>Daily Weather Summary as of 2027-01-02 05:27</title>
+         <link></link>
+         <description>
+	        Min outside temperature: 27.5&#176;F at 2027-01-02 01:59;
+         	Max outside temperature: 32.2&#176;F at 2027-01-02 04:59;
+	        Min inside temperature:  69.6&#176;F at 2027-01-02 00:01;
+	        Max inside temperature:  70.0&#176;F at 2027-01-02 00:13;
+	        Min barometer:           30.307 inHg at 2027-01-02 00:05;
+	        Max barometer:           30.342 inHg at 2027-01-02 02:36;
+            Max wind :               4 mph from 073&#176; at 2027-01-02 03:41;
+            Rain today:              0.00 in
+         </description>
+         <pubDate>Sat, 02 Jan 2027 05:27:00 CST</pubDate>
+	     <geo:lat>44.56476</geo:lat>
+    	 <geo:long>-92.59669</geo:long>
+ 		 <content:encoded><![CDATA[
+           <p>
+             Day: 02 Jan 2027<br/>
+	         Min outside temperature: 27.5&#176;F at 2027-01-02 01:59<br/>
+	         Max outside temperature: 32.2&#176;F at 2027-01-02 04:59<br/>
+	         Min inside temperature:  69.6&#176;F at 2027-01-02 00:01<br/>
+	         Max inside temperature:  70.0&#176;F at 2027-01-02 00:13<br/>
+	         Min barometer:           30.307 inHg at 2027-01-02 00:05<br/>
+	         Max barometer:           30.342 inHg at 2027-01-02 02:36<br/>
+             Max wind :               4 mph from 073&#176; at 2027-01-02 03:41<br/>
+             Rain today:              0.00 in<br/>
+        </p>
+      ]]></content:encoded>
+      </item>
+
+      <item>
+         <title>Monthly Weather Summary as of 2027-01-02 05:27</title>
+         <link></link>
+         <description>
+	        Min outside temperature: 27.5&#176;F at 2027-01-02 01:59;
+         	Max outside temperature: 33.3&#176;F at 2027-01-01 13:29;
+	        Min inside temperature:  69.1&#176;F at 2027-01-01 19:25;
+	        Max inside temperature:  70.3&#176;F at 2027-01-01 09:24;
+	        Min barometer:           30.124 inHg at 2027-01-01 01:55;
+	        Max barometer:           30.342 inHg at 2027-01-02 02:36;
+            Max wind :               6 mph from 202&#176; at 2027-01-01 08:29;
+            Rain total for month:    0.00 in
+         </description>
+         <pubDate>Sat, 02 Jan 2027 05:27:00 CST</pubDate>
+ 		 <content:encoded><![CDATA[
+           <p>
+             Month: January 2027<br/>
+	         Max outside temperature: 33.3&#176;F at 2027-01-01 13:29<br/>
+	         Min outside temperature: 27.5&#176;F at 2027-01-02 01:59<br/>
+	         Max inside temperature:  70.3&#176;F at 2027-01-01 09:24<br/>
+	         Min inside temperature:  69.1&#176;F at 2027-01-01 19:25<br/>
+	         Min barometer:           30.124 inHg at 2027-01-01 01:55<br/>
+	         Max barometer:           30.342 inHg at 2027-01-02 02:36<br/>
+             Max wind :               6 mph from 202&#176; at 2027-01-01 08:29<br/>
+             Rain total for month:    0.00 in<br/>
+        </p>
+      ]]></content:encoded>
+      </item>
+
+      <item>
+         <title>Yearly Weather Summary as of 2027-01-02 05:27</title>
+         <link></link>
+         <description>
+	        Min outside temperature: 27.5&#176;F at 2027-01-02 01:59;
+         	Max outside temperature: 33.3&#176;F at 2027-01-01 13:29;
+	        Min inside temperature:  69.1&#176;F at 2027-01-01 19:25;
+	        Max inside temperature:  70.3&#176;F at 2027-01-01 09:24;
+	        Min barometer:           30.124 inHg at 2027-01-01 01:55;
+	        Max barometer:           30.342 inHg at 2027-01-02 02:36;
+            Max wind :               6 mph from 202&#176; at 2027-01-01 08:29;
+            Rain total for year:     0.00 in
+         </description>
+         <pubDate>Sat, 02 Jan 2027 05:27:00 CST</pubDate>
+ 		 <content:encoded><![CDATA[
+           <p>
+             Year: 2027<br/>
+	         Max outside temperature: 33.3&#176;F at 2027-01-01 13:29<br/>
+	         Min outside temperature: 27.5&#176;F at 2027-01-02 01:59<br/>
+	         Max inside temperature:  70.3&#176;F at 2027-01-01 09:24<br/>
+	         Min inside temperature:  69.1&#176;F at 2027-01-01 19:25<br/>
+	         Min barometer:           30.124 inHg at 2027-01-01 01:55<br/>
+	         Max barometer:           30.342 inHg at 2027-01-02 02:36<br/>
+             Max wind :               6 mph from 202&#176; at 2027-01-01 08:29<br/>
+             Rain total for year:     0.00 in<br/>
+        </p>
+      ]]></content:encoded>
+      </item>
+
+   </channel>
+</rss>
