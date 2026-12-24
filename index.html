@@ -1,0 +1,124 @@
+<html>
+<head>
+        <meta charset="UTF-8">
+        <meta http-equiv="refresh" content="700">
+        <title>PrattShack Cam and Weather</title>
+</head>
+<body bgcolor="#FFFFFF">
+<div id="container">
+<font face="arial,helvetica" color="#000000">
+This page automatically refreshes every 10 minutes. All times are US Central.<br>
+<table>
+	<tr style="vertical-align: top">
+		<td><img src="http://204.248.115.49:8081/" border="2"></td>
+		<td>
+		No Current Weather Hazards<br><br>
+		<a href="https://forecast.weather.gov/MapClick.php?CityName=Red+Wing&state=MN&site=MPX&lat=44.5819&lon=-92.6021">Local Weather Forecast Office</a><br><br>
+		<a href="https://www.wunderground.com/dashboard/pws/KMNREDWI8">Data Archive at Wunderground</a><br>
+		</td>
+	</tr>
+</table>
+<br>
+
+<div id="stats_group">
+<table>
+        <tr style="vertical-align: top">
+                <td>
+                        <table>
+                                <tr>
+                                        <td><b>Current Conditions<br></b>2026-12-26 10:58<br></td>
+                                </tr>
+                                <tr>
+                                        <td>Temperature</td>
+                                        <td class="stats_data">30.6&#176;F<br>-0.8&#176;C</td>
+                                </tr>
+				<tr>
+					<td>Today <font color="#FF0000"><b>High</b></font> Temp</td>
+					<td class="stats_data"><font color="#FF0000">33.1&#176;F<br>0.6&#176;C</font></td>
+				</tr>
+                                <tr>
+                                        <td>Today <font color="0000CD"><b>Low</b></font> Temp</td>
+                                        <td class="stats_data"><font color="#0000CD">20.3&#176;F<br>-6.5&#176;C</font></td>
+                                </tr>
+                                <tr>
+                                        <td>Dewpoint</td>
+                                        <td class="stats_data">23.0&#176;F<br>-5.0&#176;C</td>
+                                </tr>
+                                <tr>
+                                        <td>Humidity</td>
+                                        <td class="stats_data">73%</td>
+                                </tr>
+                                <tr>
+                                        <td>Barometer</td>
+                                        <td class="stats_data">30.218 inHg<br>1023.3 mbar</td>
+                                </tr>
+                                <tr>
+                                        <td>Wind</td>
+                                        <td class="stats_data">0 mph from    N/A (N/A)</td>
+                                </tr>
+                                <tr>
+                                        <td>Rain</td>
+					<td class="stats_data">0.00 in<br>0.0 mm</td>
+                                </tr>
+				<tr>
+					<td>PM2.5</td>
+					<td class="stats_data">   N/A &#181;g/m&#179;</td>
+					<!--<td><font color="red">Sensor Offline</font></td>-->
+				</tr>
+				<tr>
+					<td>EPA AQI</td>
+					<td class="stats_data" style="text-align: center; background-color: #None;">None</td>	
+				</tr>
+				<div id="almanac">
+                                <div class="celestial_group">
+                                <div class="celestial_body">
+                                <tr>
+                                        <td><b>Celestial</b></td>
+                                </tr>
+                                <tr>
+                                        <td>Sunrise</td>
+                                        <td class="data">2026-12-26 07:45</td>
+                                </tr>
+                                <tr>
+                                        <td>Sunset</td>
+                                        <td class="data">2026-12-26 16:36</td>
+                                </tr>
+                                <tr>
+                                        <td>Moonrise</td>
+                                        <td class="data">2026-12-26 20:05</td>
+                                </tr>
+                                <tr>
+                                        <td>Moonset</td>
+                                        <td class="data">2026-12-26 10:02</td>
+                                </tr>
+                                <tr>
+                                        <td>Moon Phase</td>
+                                        <td class="data">Waning gibbous<br/>(90% full)</td>
+                                </tr>
+                                </div></div></div>
+                        </table>
+		</td>
+	        <td><table>
+			<div id="plots">
+			<tr>
+					<td><b>Previous 24 Hours</b><br>Shaded area indicates nighttime</td>
+			</tr>
+			<tr>
+					<td><img src="daytempdew.png"/></td>
+					<!--<td><img src="dayhumidity.png"/></td>-->
+					<td><img src="dayaqi.png"/></td>
+			</tr>
+			<tr>
+					<td><img src="dayrain.png"/></td>
+					<td><img src="daybarometer.png"/></td>
+			</tr>
+			</div>
+		</table></td>
+	</tr>
+</table>
+</div>
+
+<br>
+<!--<font color=red><b><i>Weather data is currently offline for hardware maintenance. 2025-05-25<b><i>-->
+</body>
+</html>
